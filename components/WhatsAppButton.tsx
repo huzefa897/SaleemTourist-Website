@@ -1,7 +1,7 @@
 import { whatsappHref } from "@/lib/site-config";
 
 export default function WhatsAppButton({
-  message = "Hi, I'd like to book a taxi.",
+  message = "Hi, I'd like to book a chauffeur.",
   floating = false,
 }: {
   message?: string;
@@ -16,9 +16,9 @@ export default function WhatsAppButton({
         target="_blank"
         rel="noopener noreferrer"
         aria-label="Chat on WhatsApp"
-        className="fixed bottom-5 right-5 z-50 flex h-14 w-14 items-center justify-center rounded-full bg-green-600 text-white shadow-lg hover:bg-green-700"
+        className="fixed bottom-5 right-5 z-50 flex h-14 w-14 items-center justify-center rounded-full bg-brand-bronze text-sm font-semibold tracking-wide text-white shadow-lg shadow-brand-bronze/30 transition-all hover:bg-brand-bronze-deep hover:shadow-xl"
       >
-        WA
+        Chat
       </a>
     );
   }
@@ -28,7 +28,7 @@ export default function WhatsAppButton({
       href={href}
       target="_blank"
       rel="noopener noreferrer"
-      className="inline-flex items-center justify-center rounded-md bg-green-600 px-5 py-3 font-medium text-white hover:bg-green-700"
+      className="inline-flex items-center justify-center rounded-[3px] bg-brand-bronze px-6 py-3 text-sm font-semibold uppercase tracking-wider text-white transition-colors hover:bg-brand-bronze-deep"
     >
       Book on WhatsApp
     </a>

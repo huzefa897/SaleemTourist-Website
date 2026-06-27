@@ -1,19 +1,61 @@
 @import "tailwindcss";
 
 :root {
-  --background: #ffffff;
-  --foreground: #171717;
+  --color-navy: #112f4d;
+  --color-navy-deep: #0b2238;
+  --color-steel: #394f69;
+  --color-slate: #66707a;
+  --color-bronze: #c7913a;
+  --color-bronze-deep: #a8762d;
+
+  --color-cream: #faf8f3;
+  --color-sand: #ece7e2;
+  --color-line: #ddd6cc;
+
+  --color-ink: #232629;
+  --color-ink-muted: #66707a;
+
+  --background: var(--color-cream);
+  --foreground: var(--color-ink);
 }
 
 @theme inline {
   --color-background: var(--background);
   --color-foreground: var(--foreground);
-  --font-sans: var(--font-geist-sans);
-  --font-mono: var(--font-geist-mono);
+  --color-brand-bronze: var(--color-bronze);
+  --color-brand-bronze-deep: var(--color-bronze-deep);
+  --color-brand-navy: var(--color-navy);
+  --color-brand-navy-deep: var(--color-navy-deep);
+  --color-brand-steel: var(--color-steel);
+  --color-brand-slate: var(--color-slate);
+  --color-brand-cream: var(--color-cream);
+  --color-brand-sand: var(--color-sand);
+  --color-brand-line: var(--color-line);
+  --color-brand-ink: var(--color-ink);
+  --color-brand-ink-muted: var(--color-ink-muted);
+  --font-sans: var(--font-sans);
+  --font-display: var(--font-display);
 }
 
 body {
   background: var(--background);
   color: var(--foreground);
-  font-family: Arial, Helvetica, sans-serif;
+  font-family: var(--font-sans), ui-sans-serif, system-ui, sans-serif;
+}
+
+.font-display {
+  font-family: var(--font-display), ui-sans-serif, system-ui, sans-serif;
+}
+
+.shadow-brand {
+  box-shadow: 0 18px 40px rgba(17, 47, 77, 0.1);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    transition-duration: 0.01ms !important;
+    animation-duration: 0.01ms !important;
+  }
 }

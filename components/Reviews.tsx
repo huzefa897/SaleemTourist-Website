@@ -6,17 +6,21 @@ export default function Reviews() {
       {reviews.map((review) => (
         <div
           key={review.name + review.route}
-          className="rounded-lg border border-zinc-200 p-4"
+          className="rounded-[4px] border border-brand-line bg-white p-5"
         >
-          <div className="mb-2 text-amber-500">
+          <div className="mb-3 text-brand-bronze" aria-label={`${review.rating} out of 5`}>
             {"★".repeat(review.rating)}
-            {"☆".repeat(5 - review.rating)}
+            <span className="text-brand-line">
+              {"★".repeat(5 - review.rating)}
+            </span>
           </div>
-          <p className="text-sm text-zinc-700">&ldquo;{review.text}&rdquo;</p>
-          <p className="mt-3 text-sm font-medium text-zinc-900">
+          <p className="text-sm leading-relaxed text-brand-ink">
+            &ldquo;{review.text}&rdquo;
+          </p>
+          <p className="mt-4 text-sm font-medium text-brand-navy">
             {review.name}
           </p>
-          <p className="text-xs text-zinc-500">{review.route}</p>
+          <p className="text-xs text-brand-ink-muted">{review.route}</p>
         </div>
       ))}
     </section>

@@ -4,49 +4,65 @@ import { siteConfig } from "@/lib/site-config";
 
 export const metadata: Metadata = {
   title: `About & Contact | ${siteConfig.businessName}`,
-  description: `Contact ${siteConfig.businessName} for outstation taxi bookings. Serving ${siteConfig.serviceArea}.`,
+  description: `Contact ${siteConfig.businessName} for executive chauffeur and corporate transportation enquiries. Serving ${siteConfig.serviceArea}.`,
 };
 
 export default function AboutPage() {
   return (
-    <div className="mx-auto max-w-3xl px-4 py-12">
-      <h1 className="text-3xl font-bold tracking-tight">About Us</h1>
-      <p className="mt-3 text-zinc-600">
-        {siteConfig.businessName} provides reliable outstation taxi service
-        across {siteConfig.serviceArea}, with fixed fares and verified
-        drivers.
+    <div className="mx-auto max-w-3xl px-4 py-16">
+      <p className="text-xs font-medium uppercase tracking-[0.2em] text-brand-bronze">
+        About &amp; Contact
+      </p>
+      <h1 className="mt-3 font-display text-4xl font-medium leading-tight text-brand-navy sm:text-5xl">
+        About Us
+      </h1>
+      <p className="mt-4 text-lg text-brand-ink-muted">
+        {siteConfig.businessName} provides executive chauffeur and corporate
+        transportation services across {siteConfig.serviceArea}, with fixed
+        fares and professionally trained chauffeurs.
       </p>
 
-      <div className="mt-8 grid gap-8 sm:grid-cols-2">
-        <div>
-          <h2 className="text-lg font-semibold">Contact</h2>
-          <dl className="mt-3 space-y-2 text-sm">
+      <div className="mt-10 grid gap-8 sm:grid-cols-2">
+        <div className="rounded-[4px] border border-brand-line bg-white p-6 shadow-brand">
+          <h2 className="font-display text-xl font-medium text-brand-navy">
+            Contact
+          </h2>
+          <dl className="mt-4 space-y-3 text-sm">
             <div>
-              <dt className="text-zinc-500">Phone</dt>
-              <dd>
-                <a href={siteConfig.phoneHref} className="font-medium">
+              <dt className="text-xs uppercase tracking-wider text-brand-ink-muted">
+                Phone
+              </dt>
+              <dd className="mt-1">
+                <a
+                  href={siteConfig.phoneHref}
+                  className="font-medium text-brand-navy hover:text-brand-bronze"
+                >
                   {siteConfig.phone}
                 </a>
               </dd>
             </div>
             <div>
-              <dt className="text-zinc-500">Address</dt>
-              <dd className="font-medium">{siteConfig.address}</dd>
+              <dt className="text-xs uppercase tracking-wider text-brand-ink-muted">
+                Address
+              </dt>
+              <dd className="mt-1 text-brand-ink">{siteConfig.address}</dd>
             </div>
             <div>
-              <dt className="text-zinc-500">Service area</dt>
-              <dd className="font-medium">{siteConfig.serviceArea}</dd>
+              <dt className="text-xs uppercase tracking-wider text-brand-ink-muted">
+                Service area
+              </dt>
+              <dd className="mt-1 text-brand-ink">{siteConfig.serviceArea}</dd>
             </div>
           </dl>
           <div className="mt-6">
-            <WhatsAppButton message="Hi, I have a question about your taxi service." />
+            <WhatsAppButton message="Hi, I have a question about your chauffeur service." />
           </div>
         </div>
 
-        <div className="h-64 overflow-hidden rounded-lg border border-zinc-200">
+        <div className="h-64 overflow-hidden rounded-[4px] border border-brand-line sm:h-auto">
           <iframe
             title="Location map"
-            className="h-full w-full"
+            className="h-full min-h-64 w-full"
             loading="lazy"
             referrerPolicy="no-referrer-when-downgrade"
             src={`https://www.google.com/maps?q=${encodeURIComponent(

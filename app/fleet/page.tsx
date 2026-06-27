@@ -14,25 +14,34 @@ const fleet = [
 
 export default function FleetPage() {
   return (
-    <div className="mx-auto max-w-5xl px-4 py-12">
-      <h1 className="text-3xl font-bold tracking-tight">Our Fleet</h1>
-      <p className="mt-3 text-zinc-600">
+    <div className="mx-auto max-w-5xl px-4 py-16">
+      <p className="text-xs font-medium uppercase tracking-[0.2em] text-brand-bronze">
+        The Fleet
+      </p>
+      <h1 className="mt-3 font-display text-4xl font-medium leading-tight text-brand-navy sm:text-5xl">
+        Our Fleet
+      </h1>
+      <p className="mt-4 text-lg text-brand-ink-muted">
         Choose the vehicle that fits your trip. All cars are AC and
         well-maintained.
       </p>
 
-      <div className="mt-8 grid gap-4 sm:grid-cols-3">
+      <div className="mt-10 grid gap-4 sm:grid-cols-3">
         {fleet.map((vehicle) => (
           <div
             key={vehicle.name}
-            className="rounded-lg border border-zinc-200 p-4"
+            className="rounded-[4px] border border-brand-line bg-white p-5"
           >
-            <div className="mb-4 flex h-32 items-center justify-center rounded-md bg-zinc-100 text-sm text-zinc-400">
+            <div className="mb-4 flex h-36 items-center justify-center rounded-[4px] bg-brand-sand text-xs uppercase tracking-wider text-brand-ink-muted">
               Photo coming soon
             </div>
-            <p className="font-medium">{vehicle.name}</p>
-            <p className="text-sm text-zinc-600">{vehicle.examples}</p>
-            <p className="mt-2 text-sm text-zinc-500">
+            <p className="font-display text-xl font-medium text-brand-navy">
+              {vehicle.name}
+            </p>
+            <p className="mt-1 text-sm text-brand-ink-muted">
+              {vehicle.examples}
+            </p>
+            <p className="mt-3 text-xs uppercase tracking-wider text-brand-ink-muted">
               {vehicle.seats} seats &middot; {vehicle.ac ? "AC" : "Non-AC"}
             </p>
           </div>

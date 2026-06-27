@@ -1,11 +1,12 @@
 export const siteConfig = {
-  businessName: "City Taxi Service",
-  tagline: "Reliable outstation cabs, fixed fares, no surprises.",
-  phone: "+91 90000 00000",
-  phoneHref: "tel:+919000000000",
-  whatsappNumber: "919000000000",
-  address: "123 Station Road, Pune, Maharashtra 411001",
-  serviceArea: "Mumbai, Pune, and surrounding cities",
+  businessName: "SaleemTourist",
+  tagline: "Executive chauffeur services delivered with professionalism and over two decades of trusted experience across Telangana & Andhra Pradesh.",
+  phone: "+91 481 234 110",
+  phoneHref: "tel:+91481234110",
+  whatsappNumber: "91481234110",
+  address:
+    "Amaan St No. 6, Owaisi Colony, Mannans Colony, KundetiGuda, Kishan Bagh, Hyderabad, Telangana 500064, India",
+  serviceArea: "Hyderabad and outstation across Telangana & Andhra Pradesh",
   url: "https://example.com",
 };
 

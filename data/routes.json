@@ -1,47 +1,47 @@
 [
   {
-    "slug": "mumbai-to-pune",
-    "from": "Mumbai",
-    "to": "Pune",
+    "slug": "hyderabad-to-vijayawada",
+    "from": "Hyderabad",
+    "to": "Vijayawada",
+    "distanceKm": 270,
+    "durationHours": 4.5,
+    "fare": 5500,
+    "blurb": "One-way and round-trip executive chauffeur service from Hyderabad to Vijayawada with sedans and SUVs. Fixed fares, professional chauffeurs."
+  },
+  {
+    "slug": "hyderabad-airport-to-city",
+    "from": "Hyderabad Airport (RGIA)",
+    "to": "Hyderabad City",
+    "distanceKm": 35,
+    "durationHours": 1,
+    "fare": 1200,
+    "blurb": "Reliable airport pickup and drop service to and from Rajiv Gandhi International Airport, with flight tracking and free waiting time."
+  },
+  {
+    "slug": "hyderabad-to-warangal",
+    "from": "Hyderabad",
+    "to": "Warangal",
     "distanceKm": 150,
-    "durationHours": 3.5,
-    "fare": 3200,
-    "blurb": "Comfortable one-way and round-trip taxi service between Mumbai and Pune, with AC sedans and SUVs available."
-  },
-  {
-    "slug": "mumbai-airport-to-pune",
-    "from": "Mumbai Airport (CSMIA)",
-    "to": "Pune",
-    "distanceKm": 160,
-    "durationHours": 3.75,
+    "durationHours": 3,
     "fare": 3500,
-    "blurb": "Reliable airport pickup and drop service from Mumbai Airport to Pune, with flight tracking and free waiting time."
+    "blurb": "Comfortable outstation chauffeur service from Hyderabad to Warangal. Ideal for day trips, temple visits, and weekend getaways."
   },
   {
-    "slug": "pune-to-mumbai",
-    "from": "Pune",
-    "to": "Mumbai",
-    "distanceKm": 150,
-    "durationHours": 3.5,
-    "fare": 3200,
-    "blurb": "Fixed-fare taxi service from Pune to Mumbai, available 24x7 with experienced drivers."
+    "slug": "hyderabad-to-srisailam",
+    "from": "Hyderabad",
+    "to": "Srisailam",
+    "distanceKm": 215,
+    "durationHours": 5,
+    "fare": 4800,
+    "blurb": "Pilgrimage and weekend chauffeur service from Hyderabad to Srisailam, with chauffeurs familiar with the ghat roads."
   },
   {
-    "slug": "pune-to-mumbai-airport",
-    "from": "Pune",
-    "to": "Mumbai Airport (CSMIA)",
-    "distanceKm": 160,
-    "durationHours": 3.75,
-    "fare": 3500,
-    "blurb": "On-time airport drop service from Pune to Mumbai Airport, ideal for early morning and late-night flights."
-  },
-  {
-    "slug": "mumbai-to-lonavala",
-    "from": "Mumbai",
-    "to": "Lonavala",
-    "distanceKm": 85,
-    "durationHours": 2,
-    "fare": 2200,
-    "blurb": "Day-trip and one-way taxi service from Mumbai to Lonavala, perfect for weekend getaways."
+    "slug": "hyderabad-to-tirupati",
+    "from": "Hyderabad",
+    "to": "Tirupati",
+    "distanceKm": 560,
+    "durationHours": 9,
+    "fare": 11500,
+    "blurb": "Long-distance darshan chauffeur service from Hyderabad to Tirupati. Overnight and multi-day packages available with professional chauffeurs."
   }
 ]

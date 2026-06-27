@@ -2,37 +2,37 @@
   {
     "name": "Rohan S.",
     "rating": 5,
-    "text": "Driver was on time and the car was spotless. Smooth ride from Mumbai to Pune, would book again.",
-    "route": "Mumbai to Pune"
+    "text": "Driver was on time and the car was spotless. Smooth ride from Hyderabad to Vijayawada, would book again.",
+    "route": "Hyderabad to Vijayawada"
   },
   {
     "name": "Anjali M.",
     "rating": 5,
-    "text": "Booked an airport pickup at 4am and the driver was waiting outside arrivals. Very professional.",
-    "route": "Mumbai Airport to Pune"
+    "text": "Booked an airport pickup at 4am and the driver was waiting outside arrivals at RGIA. Very professional.",
+    "route": "Hyderabad Airport to City"
   },
   {
     "name": "Vikram P.",
     "rating": 4,
-    "text": "Good value for a fixed fare, no haggling. Car was comfortable for the 3 hour drive.",
-    "route": "Pune to Mumbai"
+    "text": "Good value for a fixed fare, no haggling. Car was comfortable for the drive to Warangal.",
+    "route": "Hyderabad to Warangal"
   },
   {
     "name": "Sneha K.",
     "rating": 5,
-    "text": "Used them for a weekend trip to Lonavala. Driver knew the best stops along the way.",
-    "route": "Mumbai to Lonavala"
+    "text": "Used them for a Srisailam darshan trip. Driver knew the ghat roads well and we felt safe the whole way.",
+    "route": "Hyderabad to Srisailam"
   },
   {
     "name": "Imran A.",
     "rating": 5,
-    "text": "Reliable service, called ahead to confirm pickup time. Made it to my flight with time to spare.",
-    "route": "Pune to Mumbai Airport"
+    "text": "Reliable Tirupati run from Hyderabad. Driver called ahead to confirm pickup and we made it to the darshan slot easily.",
+    "route": "Hyderabad to Tirupati"
   },
   {
     "name": "Priya D.",
     "rating": 4,
-    "text": "Clean AC car and a polite driver. Will use again for future trips between Mumbai and Pune.",
-    "route": "Mumbai to Pune"
+    "text": "Clean AC sedan and a polite driver. Will use again for future trips from Hyderabad to Vijayawada.",
+    "route": "Hyderabad to Vijayawada"
   }
 ]

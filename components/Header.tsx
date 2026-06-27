@@ -4,9 +4,12 @@ import { siteConfig } from "@/lib/site-config";
 
 const navLinks = [
   { href: "/", label: "Home" },
-  { href: "/fares", label: "Fares" },
+  { href: "/services", label: "Services" },
+  { href: "/corporate", label: "Corporate" },
   { href: "/fleet", label: "Fleet" },
   { href: "/about", label: "About" },
+  { href: "/coverage", label: "Coverage" },
+  { href: "/contact", label: "Contact" },
 ];
 
 export default function Header() {
@@ -26,7 +29,7 @@ export default function Header() {
             {siteConfig.businessName}
           </span>
         </Link>
-        <nav className="hidden items-center gap-7 text-sm font-medium text-brand-ink sm:flex">
+        <nav className="hidden items-center gap-5 text-sm font-medium text-brand-ink lg:flex">
           {navLinks.map((link) => (
             <Link
               key={link.href}
@@ -37,9 +40,17 @@ export default function Header() {
             </Link>
           ))}
         </nav>
+        <div className="hidden lg:flex">
+          <Link
+            href="/book"
+            className="inline-flex items-center justify-center whitespace-nowrap rounded-[3px] bg-brand-bronze px-5 py-2.5 text-sm font-semibold uppercase tracking-wider text-white transition-colors hover:bg-brand-bronze-deep"
+          >
+            Request a Booking
+          </Link>
+        </div>
         <a
           href={siteConfig.phoneHref}
-          className="hidden text-sm font-medium text-brand-navy transition-colors hover:text-brand-bronze sm:inline"
+          className="text-sm font-medium text-brand-navy transition-colors hover:text-brand-bronze lg:hidden"
         >
           {siteConfig.phone}
         </a>

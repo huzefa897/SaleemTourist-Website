@@ -1,76 +1,120 @@
 import type { Metadata } from "next";
-import WhatsAppButton from "@/components/WhatsAppButton";
+import { Icon, icons } from "@/components/Icon";
 import { siteConfig } from "@/lib/site-config";
 
 export const metadata: Metadata = {
-  title: `About & Contact | ${siteConfig.businessName}`,
-  description: `Contact ${siteConfig.businessName} for executive chauffeur and corporate transportation enquiries. Serving ${siteConfig.serviceArea}.`,
+  title: `About Us | ${siteConfig.businessName}`,
+  description: `A legacy of trust and a commitment to excellence — ${siteConfig.businessName} has served Hyderabad with executive chauffeur services since 2004.`,
 };
+
+const pillars = [
+  {
+    icon: icons.shield,
+    title: "Our Mission",
+    body: "Deliver world-class chauffeur and transportation services with integrity and care.",
+  },
+  {
+    icon: icons.userCheck,
+    title: "Our Values",
+    body: "Safety, punctuality, respect and customer-centric service in every journey.",
+  },
+  {
+    icon: icons.award,
+    title: "Our Commitment",
+    body: "Excellence in every journey, every mile and every interaction.",
+  },
+];
+
+const stats = [
+  { value: "2004", label: "Established" },
+  { value: "20+", label: "Years of Experience" },
+  { value: "500+", label: "Happy Clients" },
+  { value: "100%", label: "Commitment" },
+];
 
 export default function AboutPage() {
   return (
-    <div className="mx-auto max-w-3xl px-4 py-16">
-      <p className="text-xs font-medium uppercase tracking-[0.2em] text-brand-bronze">
-        About &amp; Contact
-      </p>
-      <h1 className="mt-3 font-display text-4xl font-medium leading-tight text-brand-navy sm:text-5xl">
-        About Us
-      </h1>
-      <p className="mt-4 text-lg text-brand-ink-muted">
-        {siteConfig.businessName} provides executive chauffeur and corporate
-        transportation services across {siteConfig.serviceArea}, with fixed
-        fares and professionally trained chauffeurs.
-      </p>
+    <div>
+      <section className="mx-auto grid max-w-5xl gap-10 px-4 py-16 sm:grid-cols-2 sm:py-24">
+        <div className="flex flex-col gap-6">
+          <div>
+            <p className="text-xs font-medium uppercase tracking-[0.2em] text-brand-bronze">
+              About {siteConfig.businessName}
+            </p>
+            <h1 className="mt-3 font-display text-4xl font-medium leading-tight text-brand-navy sm:text-5xl">
+              A Legacy of Trust.
+              <br />A Commitment to Excellence.
+            </h1>
+            <p className="mt-4 text-lg text-brand-ink-muted">
+              For over two decades, {siteConfig.businessName} has been the
+              trusted partner for individuals, executives and businesses across{" "}
+              {siteConfig.serviceArea}.
+            </p>
+          </div>
 
-      <div className="mt-10 grid gap-8 sm:grid-cols-2">
-        <div className="rounded-[4px] border border-brand-line bg-white p-6 shadow-brand">
-          <h2 className="font-display text-xl font-medium text-brand-navy">
-            Contact
-          </h2>
-          <dl className="mt-4 space-y-3 text-sm">
-            <div>
-              <dt className="text-xs uppercase tracking-wider text-brand-ink-muted">
-                Phone
-              </dt>
-              <dd className="mt-1">
-                <a
-                  href={siteConfig.phoneHref}
-                  className="font-medium text-brand-navy hover:text-brand-bronze"
-                >
-                  {siteConfig.phone}
-                </a>
-              </dd>
-            </div>
-            <div>
-              <dt className="text-xs uppercase tracking-wider text-brand-ink-muted">
-                Address
-              </dt>
-              <dd className="mt-1 text-brand-ink">{siteConfig.address}</dd>
-            </div>
-            <div>
-              <dt className="text-xs uppercase tracking-wider text-brand-ink-muted">
-                Service area
-              </dt>
-              <dd className="mt-1 text-brand-ink">{siteConfig.serviceArea}</dd>
-            </div>
-          </dl>
-          <div className="mt-6">
-            <WhatsAppButton message="Hi, I have a question about your chauffeur service." />
+          <div className="flex flex-col gap-5">
+            {pillars.map((pillar) => (
+              <div key={pillar.title} className="flex gap-4">
+                <span className="flex h-10 w-10 shrink-0 items-center justify-center rounded-full bg-brand-sand text-brand-navy">
+                  <Icon d={pillar.icon} className="h-5 w-5" />
+                </span>
+                <div>
+                  <p className="font-display text-base font-medium text-brand-navy">
+                    {pillar.title}
+                  </p>
+                  <p className="mt-1 text-sm text-brand-ink-muted">
+                    {pillar.body}
+                  </p>
+                </div>
+              </div>
+            ))}
           </div>
         </div>
 
-        <div className="h-64 overflow-hidden rounded-[4px] border border-brand-line sm:h-auto">
-          <iframe
-            title="Location map"
-            className="h-full min-h-64 w-full"
-            loading="lazy"
-            referrerPolicy="no-referrer-when-downgrade"
-            src={`https://www.google.com/maps?q=${encodeURIComponent(
-              siteConfig.address
-            )}&output=embed`}
-          />
+        <div className="relative overflow-hidden rounded-[10px] bg-brand-navy">
+          <svg
+            className="pointer-events-none absolute -right-16 -top-16 h-72 w-72 text-white/5"
+            viewBox="0 0 200 320"
+            fill="none"
+            aria-hidden="true"
+          >
+            <ellipse
+              cx="100"
+              cy="160"
+              rx="70"
+              ry="150"
+              stroke="currentColor"
+              strokeWidth="10"
+            />
+            <ellipse
+              cx="100"
+              cy="160"
+              rx="55"
+              ry="135"
+              stroke="currentColor"
+              strokeWidth="3"
+            />
+          </svg>
+          <div className="flex h-full min-h-72 items-center justify-center">
+            <Icon d={icons.building} className="h-20 w-20 text-white/30" />
+          </div>
         </div>
-      </div>
+      </section>
+
+      <section className="border-t border-brand-line bg-white">
+        <div className="mx-auto grid max-w-5xl grid-cols-2 gap-8 px-4 py-12 text-center sm:grid-cols-4">
+          {stats.map((stat) => (
+            <div key={stat.label}>
+              <p className="font-display text-2xl font-semibold text-brand-navy sm:text-3xl">
+                {stat.value}
+              </p>
+              <p className="mt-1 text-xs uppercase tracking-wider text-brand-ink-muted">
+                {stat.label}
+              </p>
+            </div>
+          ))}
+        </div>
+      </section>
     </div>
   );
 }
